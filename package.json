@@ -33,18 +33,18 @@
   },
   "devDependencies": {
     "@firebase/rules-unit-testing": "^6.0.0",
-    "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.2",
-    "@vitest/coverage-v8": "^5.1.1",
-    "fast-check": "^4.10.3",
+    "@vitest/coverage-v8": "^5.1.2",
+    "fast-check": "^4.11.0",
     "firebase-tools": "^15.37.0",
-    "oxlint": "^1.94.0",
-    "oxlint-tsgolint": "~7.0.2007",
+    "oxlint": "^1.95.0",
+    "oxlint-tsgolint": "~7.0.2009",
     "prettier": "^3.10.1",
     "typescript": "~7.0.2",
-    "vite": "^8.3.6",
-    "vitest": "^5.1.1"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }
