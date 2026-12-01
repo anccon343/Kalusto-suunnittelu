@@ -315,10 +315,10 @@ export function GigEditor({ baseline: storedBaseline }: { baseline?: Stored<Gig>
         </Paper>
 
         <Group justify="flex-end" gap="sm">
-          <Button variant="default" size="md" onClick={() => void navigate(cancelTo)}>
+          <Button variant="default" onClick={() => void navigate(cancelTo)}>
             {t.edit.cancel}
           </Button>
-          <Button type="submit" size="md" loading={saving}>
+          <Button type="submit" loading={saving}>
             {t.edit.save}
           </Button>
         </Group>
@@ -332,10 +332,10 @@ export function GigEditor({ baseline: storedBaseline }: { baseline?: Stored<Gig>
         <Stack>
           <Text size="sm">{t.edit.leave.body}</Text>
           <Group justify="flex-end" gap="sm">
-            <Button variant="default" size="md" onClick={() => blocker.reset?.()}>
+            <Button variant="default" onClick={() => blocker.reset?.()}>
               {t.edit.leave.stay}
             </Button>
-            <Button color="red" size="md" onClick={() => blocker.proceed?.()}>
+            <Button color="red" onClick={() => blocker.proceed?.()}>
               {t.edit.leave.leave}
             </Button>
           </Group>

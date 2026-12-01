@@ -126,7 +126,7 @@ export function GigActions({
             <Text size="sm">{tp.cancelBody}</Text>
           )}
           <Group justify="flex-end" gap="sm">
-            <Button variant="default" size="md" onClick={() => setDialog(null)}>
+            <Button variant="default" onClick={() => setDialog(null)}>
               {tp.keep}
             </Button>
             <Button
@@ -146,10 +146,10 @@ export function GigActions({
         <Stack>
           <Text size="sm">{tp.deleteBody}</Text>
           <Group justify="flex-end" gap="sm">
-            <Button variant="default" size="md" onClick={() => setDialog(null)}>
+            <Button variant="default" onClick={() => setDialog(null)}>
               {tp.keepIt}
             </Button>
-            <Button color="red" size="md" loading={busy} onClick={() => void remove()}>
+            <Button color="red" loading={busy} onClick={() => void remove()}>
               {tp.deleteConfirm}
             </Button>
           </Group>

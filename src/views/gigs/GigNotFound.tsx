@@ -7,7 +7,7 @@ export function GigNotFound() {
     <Stack align="flex-start">
       <Title order={2}>{t.notFound.title}</Title>
       <Text>{t.notFound.body}</Text>
-      <Button component={Link} to="/kalenteri" variant="default" size="md">
+      <Button component={Link} to="/kalenteri" variant="default">
         {t.notFound.toCalendar}
       </Button>
     </Stack>

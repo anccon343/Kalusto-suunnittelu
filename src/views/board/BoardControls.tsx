@@ -38,7 +38,7 @@ export function PeriodNav({
       >
         <IconChevronLeft size={20} />
       </ActionIcon>
-      <Button variant="default" size="md" flex="none" onClick={onToday}>
+      <Button variant="default" flex="none" onClick={onToday}>
         {t.today}
       </Button>
       <ActionIcon

@@ -143,10 +143,10 @@ function RemoveUserModal({ user, onClose }: { user: AllowedUser; onClose: () => 
       <Stack>
         <Text>{tu.removeBody(user.name, user.email)}</Text>
         <Group justify="flex-end">
-          <Button variant="default" size="md" onClick={onClose} disabled={busy} data-autofocus>
+          <Button variant="default" onClick={onClose} disabled={busy} data-autofocus>
             {fi.cancel}
           </Button>
-          <Button color="red" size="md" loading={busy} onClick={() => void remove()}>
+          <Button color="red" loading={busy} onClick={() => void remove()}>
             {tu.removeConfirm}
           </Button>
         </Group>

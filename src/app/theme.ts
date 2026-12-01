@@ -30,7 +30,11 @@ export const theme = createTheme({
   cursorType: 'pointer',
   components: {
     Button: { defaultProps: { size: 'sm' } },
-    Badge: { defaultProps: { variant: 'light', radius: 'xs' } },
+    // Sentence case badges (docs/UI.md: no spaced-out capitals).
+    Badge: {
+      defaultProps: { variant: 'light', radius: 'xs' },
+      styles: { root: { textTransform: 'none', fontWeight: 600, letterSpacing: 0 } },
+    },
     Paper: { defaultProps: { shadow: 'none', withBorder: true } },
     Card: { defaultProps: { shadow: 'none', withBorder: true } },
     Modal: { defaultProps: { transitionProps: { duration: 0 } } },

@@ -131,10 +131,10 @@ export function UserModal({
             }}
           />
           <Group justify="flex-end" mt="sm">
-            <Button variant="default" size="md" onClick={onClose} disabled={busy}>
+            <Button variant="default" onClick={onClose} disabled={busy}>
               {fi.cancel}
             </Button>
-            <Button type="submit" size="md" loading={busy}>
+            <Button type="submit" loading={busy}>
               {baseline ? fi.save : tu.add}
             </Button>
           </Group>
